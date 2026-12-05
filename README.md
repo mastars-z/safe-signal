@@ -5,6 +5,7 @@
 Dehninnete is a Flutter-based safety and support application designed to help women experiencing gender-based violence (GBV) access confidential support, connect with verified professionals, and request emergency assistance.
 
 The project aims to make support services more accessible through technology while prioritizing users' privacy, safety, and personal choices.
+(deployment link)[build\app\outputs\flutter-apk\app-release.apk]
 
 ## Project Objectives
 
