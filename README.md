@@ -6,7 +6,7 @@ Dehninnete is a Flutter-based safety and support application designed to help wo
 
 The project aims to make support services more accessible through technology while prioritizing users' privacy, safety, and personal choices.
 
-[deployment link](build\app\outputs\flutter-apk\app-release.apk)
+You can download the apk here [build\app\outputs\flutter-apk\app-release.apk](build\app\outputs\flutter-apk\app-release.apk)
 
 ## Project Objectives
 
