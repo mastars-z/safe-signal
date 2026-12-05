@@ -1,0 +1,21 @@
+name: safesignal
+description: SafeSignal - confidential women's support, referral and emergency platform (prototype).
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^13.0.1        # one-time location fix for SOS (permission handled in code)
+  supabase_flutter: ^2.8.0   # backend client (used when you wire the data layer, see README)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
